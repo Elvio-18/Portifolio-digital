@@ -152,7 +152,7 @@ const profile = {
   ],
   personalBrand: {
     title: 'FrameLab — @elvio.coe',
-    text: 'Tech & Lifestyle • linktr.ee/frame_lab19',
+    text: 'Tech & Lifestyle • linktr.ee/elviocoelho19',
   },
 };
 
@@ -160,8 +160,9 @@ const links = {
   // Hrefs exatamente como no HTML fonte (Instagram sem "www").
   instagram: 'https://instagram.com/elvio.coe',
   instagramHandle: '@elvio.coe',
-  linktree: 'https://linktr.ee/frame_lab19',
-  linktreeShort: 'linktr.ee/frame_lab19',
+  linktree:
+    'https://linktr.ee/elviocoelho19?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaePJ4baPlyA6urlaGlk-VWF5m9q-tQRUmDdFP_xXv8Y8l1OjmcQxVcrPd_ENA_aem_GMuf2I7A4GH_4Z49Z-sitQ',
+  linktreeShort: 'linktr.ee/elviocoelho19',
   // Definidos aqui (e servidos pela API), mas não renderizados no
   // HTML fonte — por isso não aparecem em nenhum componente.
   linkedin: 'https://www.linkedin.com/in/elvio-gabriel-8744b92b9',
@@ -273,7 +274,7 @@ const projects = [
     image: '/project-design.webp',
     imageAlt: 'Ilustração de mesa de design com paleta de cores neutras, papéis e tablet',
     tags: ['Identidade visual', 'Tipografia', 'Layout', 'Microsoft 365'],
-    repo: 'https://linktr.ee/frame_lab19',
+    repo: 'https://linktr.ee/elviocoelho19?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaePJ4baPlyA6urlaGlk-VWF5m9q-tQRUmDdFP_xXv8Y8l1OjmcQxVcrPd_ENA_aem_GMuf2I7A4GH_4Z49Z-sitQ',
     repoLabel: null,
     linkLabel: null,
     linkClass: null,

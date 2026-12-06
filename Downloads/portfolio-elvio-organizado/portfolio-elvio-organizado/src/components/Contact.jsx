@@ -45,7 +45,7 @@ export default function Contact() {
               Instagram — {links.instagramHandle} ↗
             </a>
             <a className="btn ghost" href={links.linktree}>
-              Linktree — frame_lab19 ↗
+              Linktree — elviocoelho19 ↗
             </a>
             <button className="btn ghost" type="button" onClick={copyLink}>
               Copiar link do Linktree
