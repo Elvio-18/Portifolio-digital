@@ -16,6 +16,7 @@ const mainNavLinks = [
 const mobileNavLinks = [
   ...mainNavLinks,
   { href: '#contato', label: 'Contato' },
+  { href: '#avaliacoes', label: 'Avaliações' },
 ];
 
 export default function Navbar() {

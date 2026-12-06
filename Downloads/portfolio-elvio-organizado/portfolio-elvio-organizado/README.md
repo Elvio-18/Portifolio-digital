@@ -40,7 +40,8 @@ portfolio-elvio-organizado/
 │   │   └── api/          # rotas de API do Next (funcionam na Vercel)
 │   │       ├── health/route.js   # GET /api/health
 │   │       ├── profile/route.js  # GET /api/profile
-│   │       └── projects/route.js # GET /api/projects
+│   │       ├── projects/route.js # GET /api/projects
+│   │       └── feedback/route.js # GET + POST /api/feedback (avaliações)
 │   ├── components/       # um arquivo por seção do site (React)
 │   │   ├── Navbar.jsx         # cabeçalho fixo + menu mobile
 │   │   ├── Hero.jsx           # hero em grade + marquee de temas
@@ -52,6 +53,7 @@ portfolio-elvio-organizado/
 │   │   ├── Identity.jsx       # 06 — Identidade visual (paleta e princípios)
 │   │   ├── Routine.jsx        # Rotina que sustenta o portfólio
 │   │   ├── Contact.jsx        # 07 — Contato & links (botão copiar Linktree)
+│   │   ├── Feedback.jsx       # 08 — Avaliações (nota 1-5 + feedback)
 │   │   ├── Footer.jsx         # rodapé
 │   │   ├── RevealInit.jsx     # animação de revelar ao rolar a página
 │   │   └── RichText.jsx       # ajuda para negrito/itálico dos textos
@@ -76,6 +78,16 @@ portfolio-elvio-organizado/
   mesmo JSON das APIs do Express. Na Vercel o `server.js` não roda, mas
   essas rotas sim — por isso `/api/health`, `/api/profile` e
   `/api/projects` funcionam lá também.
+- **Avaliações dos visitantes:** a seção "08 — Avaliações"
+  (`src/components/Feedback.jsx`) mostra a média das notas, a
+  quantidade de avaliações e os feedbacks mais recentes, e deixa o
+  visitante dar uma nota de 1 a 5 estrelas com um comentário. Os dados
+  ficam num arquivo JSON no Vercel Blob (store `portifolio-feedback`):
+  `GET /api/feedback` lê e `POST /api/feedback` salva. O acesso usa a
+  variável `BLOB_READ_WRITE_TOKEN`, criada automaticamente na Vercel
+  quando o store foi ligado ao projeto. Sem essa variável (por exemplo,
+  rodando local sem configurar), o formulário mostra uma mensagem de
+  erro ao enviar.
 
 ## Abrir no VS Code
 

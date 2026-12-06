@@ -7,6 +7,7 @@ import Projects from '@/components/Projects';
 import Stack from '@/components/Stack';
 import Identity from '@/components/Identity';
 import Contact from '@/components/Contact';
+import Feedback from '@/components/Feedback';
 import Footer from '@/components/Footer';
 import RevealInit from '@/components/RevealInit';
 
@@ -25,6 +26,7 @@ export default function Home() {
         <Stack />
         <Identity />
         <Contact />
+        <Feedback />
       </main>
       <Footer />
       <RevealInit />

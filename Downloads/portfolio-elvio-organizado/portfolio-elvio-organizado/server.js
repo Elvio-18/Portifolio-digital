@@ -11,7 +11,14 @@ const handle = app.getRequestHandler();
 
 app.prepare().then(() => {
   const server = express();
-  server.use(express.json());
+  // O express.json() não pode rodar em /api/feedback: ele consumiria o
+  // corpo da requisição antes da rota do Next.js ler (request.json()),
+  // e o envio da avaliação falharia. As APIs do Express são só GET,
+  // então o JSON só é interpretado nas outras rotas.
+  server.use((req, res, next) => {
+    if (req.path.startsWith('/api/feedback')) return next();
+    return express.json()(req, res, next);
+  });
 
   // API do portfólio (Express)
   server.get('/api/health', (req, res) => {

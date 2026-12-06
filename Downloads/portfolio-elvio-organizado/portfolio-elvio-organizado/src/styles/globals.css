@@ -185,6 +185,33 @@ section{padding:56px 0}
 .r-card h3{margin:8px 0 6px; font-size:16px}
 .r-card p{margin:0; font-size:13.5px; color:var(--muted); line-height:1.55}
 
+/* Avaliações */
+.fb-grid{display:grid; gap:16px}
+@media(min-width:900px){ .fb-grid{grid-template-columns:.9fr 1.1fr; align-items:start} }
+.fb-summary{background:var(--surface); border:1px solid var(--line); border-radius:24px; padding:24px; position:sticky; top:88px}
+@media(max-width:899px){ .fb-summary{position:static} }
+.fb-avg{font-size:56px; font-weight:800; letter-spacing:-.03em; line-height:1}
+.fb-stars{font-size:22px; letter-spacing:3px; color:var(--muted); line-height:1.2; margin:10px 0 6px}
+.fb-stars .on{color:#b98a2f}
+.fb-star-btn{background:none; border:0; padding:0 2px; font-size:26px; line-height:1; color:var(--stone); min-height:0}
+.fb-star-btn.on{color:#b98a2f}
+.fb-star-btn:hover{transform:scale(1.12)}
+.fb-muted{color:var(--muted); font-size:14px; margin:0}
+.fb-form{display:grid; gap:14px; margin-top:20px; text-align:left}
+.fb-form label{display:grid; gap:6px; font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.fb-form input, .fb-form textarea{width:100%; padding:12px 14px; border-radius:12px; border:1px solid var(--line2); background:var(--surface2); color:var(--ink); font-family:var(--font); font-size:14.5px; line-height:1.5; resize:vertical}
+.fb-form input:focus, .fb-form textarea:focus{outline:2px solid var(--ink); outline-offset:1px}
+.fb-form .btn:disabled{opacity:.45; cursor:not-allowed; transform:none}
+.fb-ok{color:#2f7d4f; font-size:14px; margin:0}
+.fb-error{color:#a33327; font-size:14px; margin:0}
+.fb-list{display:grid; gap:12px; align-content:start}
+.fb-item{background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:18px 20px}
+.fb-item-head{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 12px; margin-bottom:6px}
+.fb-item-head strong{font-size:15px}
+.fb-item-stars{color:#b98a2f; letter-spacing:2px; font-size:13px}
+.fb-item-head time{margin-left:auto; font-family:var(--mono); font-size:11.5px; color:var(--muted)}
+.fb-item p{margin:0; font-size:14.5px; color:var(--ink2); line-height:1.6}
+
 /* CTA */
 .cta{background:var(--ink); color:var(--bg); border-radius:28px; padding:28px; position:relative; overflow:hidden}
 @media(min-width:768px){ .cta{padding:40px} }
